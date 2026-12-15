@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this design, please cite it as below."
+title: "1.2 V Bandgap Voltage Reference in IHP SG13G2"
+type: software
+authors:
+  - given-names: Udara Ranabahu S A
+    family-names: Suraweera Arachchige
+    email: suraweera@ieee.org
+repository-code: "https://github.com/u-su/Project-BGR-1v2-SG13G2"
+license: Apache-2.0
+version: "1.0"
+date-released: "2026-12-13"
+keywords:
+  - bandgap reference
+  - voltage reference
+  - IHP SG13G2
+  - open-source PDK
+  - analog layout
+  - KLayout

@@ -1,0 +1,23 @@
+* Post-layout loop gain (break at the MN3 gate, extracted RC netlist), typical, 3 temperatures
+.include sim/tb/models_tt.inc
+.include sim/tb/bgr_stb_post.spice
+VDD vdd 0 3.3
+VINJ inj 0 dc 0 ac 1
+X1 vdd 0 vref vbuf vdd inj bgr_stb
+.control
+set wr_singlescale
+set wr_vecnames
+foreach t -40 27 125
+  option temp = $t
+  ac dec 20 0.1 1G
+  let T = -v(x1.o1m)/v(x1.g3)
+  let Tdb = db(T)
+  let Tph = 180/PI*cph(T)
+  meas ac a0 find Tdb at=1
+  meas ac fu when Tdb=0
+  meas ac ph_u find Tph when Tdb=0
+  echo "T=$t A0=$&a0 dB fu=$&fu Hz phase_at_fu=$&ph_u"
+  wrdata sim/tb/res_stb_post_{$t}.txt Tdb Tph
+end
+.endc
+.end

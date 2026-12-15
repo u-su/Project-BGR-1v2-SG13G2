@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1800" height="900" version="1.1">
+<style type="text/css">
+.l0{
+  fill: #ffffff;
+  stroke: #ffffff;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.23016;
+}
+.l1{
+  fill: #0099cc;
+  stroke: #0099cc;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.23016;
+}
+.l2{
+  fill: #aaaaaa; fill-opacity: 0.2;
+  stroke: #aaaaaa;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.23016;
+}
+.l3{
+  fill: #222222; fill-opacity: 0.5;
+  stroke: #222222;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.23016;
+}
+.l4{
+  fill: #229900;
+  stroke: #229900;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.23016;
+}
+.l5{
+  fill: #bb2200;
+  stroke: #bb2200;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.23016;
+}
+.l6{
+  fill: #0066cc; fill-opacity: 0.5;
+  stroke: #0066cc;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.23016;
+}
+.l7{
+  fill: #ff0000; fill-opacity: 0.5;
+  stroke: #ff0000;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.23016;
+}
+.l8{
+  fill: #888800; fill-opacity: 0.5;
+  stroke: #888800;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.23016;
+}
+.l9{
+  fill: #00aaaa; fill-opacity: 0.5;
+  stroke: #00aaaa;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.23016;
+}
+.l10{
+  fill: #880088;
+  stroke: #880088;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.23016;
+}
+.l11{
+  fill: #00ff00; fill-opacity: 0.5;
+  stroke: #00ff00;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.23016;
+}
+.l12{
+  fill: #0000cc; fill-opacity: 0.5;
+  stroke: #0000cc;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.23016;
+}
+.l13{
+  fill: #666600; fill-opacity: 0.5;
+  stroke: #666600;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.23016;
+}
+.l14{
+  fill: #557755; fill-opacity: 0.2;
+  stroke: #557755;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.23016;
+}
+.l15{
+  fill: #aa2222; fill-opacity: 0.5;
+  stroke: #aa2222;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.23016;
+}
+.l16{
+  fill: #7ccc40; fill-opacity: 0.5;
+  stroke: #7ccc40;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.23016;
+}
+.l17{
+  fill: #00ffcc; fill-opacity: 0.2;
+  stroke: #00ffcc;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.23016;
+}
+.l18{
+  fill: #ce0097; fill-opacity: 0.5;
+  stroke: #ce0097;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.23016;
+}
+.l19{
+  fill: #d2d46b; fill-opacity: 0.2;
+  stroke: #d2d46b;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.23016;
+}
+.l20{
+  fill: #ef6158; fill-opacity: 0.2;
+  stroke: #ef6158;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.23016;
+}
+.l21{
+  fill: #fdb200; fill-opacity: 0.2;
+  stroke: #fdb200;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 1.23016;
+}
+text {font-family: Arial;}
+</style>
+<rect class="l0" x="0" y="0" width="1800" height="900"/>
+<path class="l4" d="M232.846 468.452L495.279 468.452"/>
+<path class="l4" d="M495.279 468.452L495.279 665.277"/>
+<path class="l4" d="M232.846 665.277L495.279 665.277"/>
+<path class="l4" d="M232.846 468.452L232.846 665.277"/>
+<path class="l4" d="M364.062 435.648L364.062 468.452"/>
+<path class="l4" d="M364.062 665.277L364.062 698.081"/>
+<path class="l4" d="M495.279 566.865L528.083 566.865"/>
+<path class="l4" d="M495.279 632.473L528.083 632.473"/>
+<path class="l4" d="M200.042 566.865L232.846 566.865"/>
+<path class="l4" d="M171.338 333.135L179.539 333.135"/>
+<path class="l4" d="M175.439 329.035L175.439 337.236"/>
+<path class="l4" d="M167.238 320.834L167.238 419.246"/>
+<circle class="l4" cx="167.238" cy="370.04" r="24.6031" style="fill:none;" />
+<path class="l4" d="M364.062 763.69L364.062 784.192"/>
+<path class="l4" d="M355.861 784.192L372.264 784.192"/>
+<path class="l4" d="M364.062 792.393L372.264 784.192"/>
+<path class="l4" d="M355.861 784.192L364.062 792.393"/>
+<path class="l4" d="M774.114 140.411L888.929 140.411"/>
+<path class="l4" d="M774.114 140.411L774.114 173.215"/>
+<path class="l4" d="M774.114 386.442L888.929 386.442"/>
+<path class="l4" d="M774.114 386.442L774.114 419.246"/>
+<path class="l5" d="M359.962 431.548L368.163 431.548L368.163 439.749L359.962 439.749L359.962 431.548z"/>
+<path class="l5" d="M359.962 693.981L368.163 693.981L368.163 702.182L359.962 702.182L359.962 693.981z"/>
+<path class="l5" d="M523.983 562.764L532.184 562.764L532.184 570.965L523.983 570.965L523.983 562.764z"/>
+<path class="l5" d="M523.983 628.372L532.184 628.372L532.184 636.574L523.983 636.574L523.983 628.372z"/>
+<path class="l5" d="M195.941 562.764L204.142 562.764L204.142 570.965L195.941 570.965L195.941 562.764z"/>
+<path class="l5" d="M163.137 316.733L171.338 316.733L171.338 324.934L163.137 324.934L163.137 316.733z"/>
+<path class="l5" d="M163.137 415.146L171.338 415.146L171.338 423.347L163.137 423.347L163.137 415.146z"/>
+<path class="l5" d="M359.962 759.589L368.163 759.589L368.163 767.79L359.962 767.79L359.962 759.589z"/>
+<path class="l5" d="M624.445 564.814L628.546 564.814L628.546 568.915L624.445 568.915L624.445 564.814z"/>
+<path class="l5" d="M362.012 269.577L366.113 269.577L366.113 273.678L362.012 273.678L362.012 269.577z"/>
+<path class="l5" d="M624.445 630.423L628.546 630.423L628.546 634.523L624.445 634.523L624.445 630.423z"/>
+<path class="l5" d="M99.5791 564.814L103.68 564.814L103.68 568.915L99.5791 568.915L99.5791 564.814z"/>
+<text fill="#222222"  xml:space="preserve" font-size="21.3227" transform="translate(372.264, 492.734)" >VDD</text>
+<text fill="#222222"  xml:space="preserve" font-size="21.3227" transform="translate(372.264, 651.834)" >VSS</text>
+<text fill="#222222"  xml:space="preserve" font-size="21.3227" transform="translate(432.078, 574.744)" >VREF</text>
+<text fill="#222222"  xml:space="preserve" font-size="21.3227" transform="translate(429.078, 640.353)" >VBUF</text>
+<text fill="#222222"  xml:space="preserve" font-size="21.3227" transform="translate(241.047, 574.744)" >EN</text>
+<text fill="#222222"  xml:space="preserve" font-size="34.1163" transform="translate(327.978, 558.477)" >bgr</text>
+<text fill="#222222"  xml:space="preserve" font-size="21.3227" transform="translate(232.846, 455.009)" >x1</text>
+<text fill="#222222"  xml:space="preserve" font-size="17.0581" transform="translate(200.042, 354.775)" >VDD</text>
+<text fill="#222222"  xml:space="preserve" font-size="17.0581" transform="translate(200.042, 395.78)" >3.3</text>
+<text fill="#0099cc"  xml:space="preserve" font-size="17.0581" transform="translate(376.364, 787.379)" >GND</text>
+<text fill="#0099cc"  xml:space="preserve" font-size="28.1459" transform="translate(638.797, 579.095)" >VREF</text>
+<text fill="#0099cc"  xml:space="preserve" font-size="28.1459" transform="translate(376.364, 283.857)" >VDD</text>
+<text fill="#0099cc"  xml:space="preserve" font-size="28.1459" transform="translate(638.797, 644.703)" >VBUF</text>
+<text fill="#0099cc"  xml:space="preserve" font-size="28.1459" transform="translate(26.3279, 579.095)" >VDD</text>
+<text fill="#222222"  xml:space="preserve" font-size="25.5872" transform="translate(782.315, 130.84)" >MODELS</text>
+<text fill="#222222"  xml:space="preserve" font-size="25.5872" style="font-family:Arial;" transform="translate(798.717, 171.845)" >.lib cornerHBT.lib hbt_typ</text>
+<text fill="#222222"  xml:space="preserve" font-size="25.5872" style="font-family:Arial;" transform="translate(798.717, 201.194)" >.lib cornerRES.lib res_typ</text>
+<text fill="#222222"  xml:space="preserve" font-size="25.5872" style="font-family:Arial;" transform="translate(798.717, 230.542)" >.lib cornerMOShv.lib mos_tt</text>
+<text fill="#222222"  xml:space="preserve" font-size="25.5872" style="font-family:Arial;" transform="translate(798.717, 259.891)" >.lib cornerCAP.lib cap_typ</text>
+<text fill="#222222"  xml:space="preserve" font-size="25.5872" transform="translate(782.315, 376.871)" >NGSPICE</text>
+<text fill="#222222"  xml:space="preserve" font-size="25.5872" style="font-family:Arial;" transform="translate(798.717, 417.876)" >.control</text>
+<text fill="#222222"  xml:space="preserve" font-size="25.5872" style="font-family:Arial;" transform="translate(798.717, 447.225)" >dc temp -40 125 1</text>
+<text fill="#222222"  xml:space="preserve" font-size="25.5872" style="font-family:Arial;" transform="translate(798.717, 476.573)" >let tc = (maximum(v(vref))-minimum(v(vref)))/mean(v(vref))/165*1e6</text>
+<text fill="#222222"  xml:space="preserve" font-size="25.5872" style="font-family:Arial;" transform="translate(798.717, 505.922)" >meas dc v25 find v(vref) at=25</text>
+<text fill="#222222"  xml:space="preserve" font-size="25.5872" style="font-family:Arial;" transform="translate(798.717, 535.27)" >meas dc i25 find i(VDD) at=25</text>
+<text fill="#222222"  xml:space="preserve" font-size="25.5872" style="font-family:Arial;" transform="translate(798.717, 564.619)" >echo "TC_PPM=$&amp;tc"</text>
+<text fill="#222222"  xml:space="preserve" font-size="25.5872" style="font-family:Arial;" transform="translate(798.717, 593.968)" >.endc</text>
+<path class="l1" d="M364.062 271.628L364.062 435.648"/>
+<path class="l1" d="M167.238 271.628L364.062 271.628"/>
+<path class="l1" d="M167.238 271.628L167.238 320.834"/>
+<path class="l1" d="M167.238 419.246L167.238 763.69"/>
+<path class="l1" d="M364.062 698.081L364.062 763.69"/>
+<path class="l1" d="M167.238 763.69L364.062 763.69"/>
+<path class="l1" d="M528.083 566.865L626.496 566.865"/>
+<path class="l1" d="M528.083 632.473L626.496 632.473"/>
+<path class="l1" d="M101.629 566.865L200.042 566.865"/>
+<text fill="#222222"  xml:space="preserve" font-size="34.1163" transform="translate(36.0211, 105.78)" >Testbench: VREF versus temperature, -40 to 125 C, VDD = 3.3 V, typical models</text>
+</svg>

@@ -1,0 +1,16 @@
+* VBE of pnpMPA (diode-connected, 2 x 1 um) vs temperature and current, typical
+.lib cornerHBT.lib hbt_typ
+.lib cornerMOSlv.lib mos_tt
+I1 0 e 1u
+XQ 0 0 e pnpMPA a=2p p=6u m=1
+.control
+foreach t -40 27 125
+  option temp = $t
+  dc I1 0.25u 4u 0.25u
+  meas dc v025 find v(e) at=0.25u
+  meas dc v1 find v(e) at=1u
+  meas dc v4 find v(e) at=4u
+  echo "T=$t VBE(0.25u)=$&v025 VBE(1u)=$&v1 VBE(4u)=$&v4"
+end
+.endc
+.end

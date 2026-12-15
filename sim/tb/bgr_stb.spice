@@ -1,0 +1,107 @@
+* bgr: first-order bandgap reference with a VREF buffer and enable, IHP SG13G2, 3.3 V devices
+* Ports: VDD VSS VREF (core output, unbuffered) VBUF (buffered output) EN (high = on, pulled up inside, filtered)
+* Unit devices as drawn in layout:
+*   PMOS unit  sg13_hv_pmos w=2u l=6u   NMOS unit sg13_hv_nmos w=2u l=6u
+*   PNP unit   pnpMPA 2u x 1u            R unit    rppd w=1u l=40u (about 10.4 kOhm)
+* R1 = 2 units, R2 = 16 units in series.
+.subckt bgr_stb VDD VSS VREF VBUF EN INJ
+* --- PMOS mirror row (gate VG), unit w=2u l=6u
+XMP1 VA   VG VDD VDD sg13_hv_pmos w=2u l=6u ng=1 m=2
+XMP2 VB   VG VDD VDD sg13_hv_pmos w=2u l=6u ng=1 m=2
+XMP3 VREF VG VDD VDD sg13_hv_pmos w=2u l=6u ng=1 m=2
+XMP7 VG   VG VDD VDD sg13_hv_pmos w=2u l=6u ng=1 m=2
+XMP6 VT   VG VDD VDD sg13_hv_pmos w=2u l=6u ng=1 m=4
+XMPS SD   VG VDD VDD sg13_hv_pmos w=2u l=6u ng=1 m=1
+XMPD1 VDD VG VDD VDD sg13_hv_pmos w=2u l=6u ng=1 m=3
+* --- bipolar core: Q1 x1 (centre of 3x3), Q2 x8 (ring), Q3 x1, 2 dummies
+XQ1 VSS VSS VA  pnpMPA a=2p p=6u m=1
+XQ2 VSS VSS VX  pnpMPA a=2p p=6u m=8
+XQ3 VSS VSS VQ3 pnpMPA a=2p p=6u m=1
+XQD VSS VSS VSS pnpMPA a=2p p=6u m=2
+* --- resistors: R1 = 2 units (VB to VX), R2 = 16 units (VREF to VQ3), 2 dummies
+XR1_01 VB  R1M VSS rppd w=1u l=40u b=0
+XR1_02 R1M VX  VSS rppd w=1u l=40u b=0
+XR2_01 VREF R2N1 VSS rppd w=1u l=40u b=0
+XR2_02 R2N1 R2N2 VSS rppd w=1u l=40u b=0
+XR2_03 R2N2 R2N3 VSS rppd w=1u l=40u b=0
+XR2_04 R2N3 R2N4 VSS rppd w=1u l=40u b=0
+XR2_05 R2N4 R2N5 VSS rppd w=1u l=40u b=0
+XR2_06 R2N5 R2N6 VSS rppd w=1u l=40u b=0
+XR2_07 R2N6 R2N7 VSS rppd w=1u l=40u b=0
+XR2_08 R2N7 R2N8 VSS rppd w=1u l=40u b=0
+XR2_09 R2N8 R2N9 VSS rppd w=1u l=40u b=0
+XR2_10 R2N9 R2N10 VSS rppd w=1u l=40u b=0
+XR2_11 R2N10 R2N11 VSS rppd w=1u l=40u b=0
+XR2_12 R2N11 R2N12 VSS rppd w=1u l=40u b=0
+XR2_13 R2N12 R2N13 VSS rppd w=1u l=40u b=0
+XR2_14 R2N13 R2N14 VSS rppd w=1u l=40u b=0
+XR2_15 R2N14 R2N15 VSS rppd w=1u l=40u b=0
+XR2_16 R2N15 VQ3 VSS rppd w=1u l=40u b=0
+XRD VSS VSS VSS rppd w=1u l=40u b=0 m=2
+* --- error amplifier: PMOS pair (w=4u l=4u, m=4 each), NMOS mirror and gain stage as stacks of
+*     three series 2/6 um devices (2/18 um), gain stage into XMP7. Sized for mismatch
+XMP4 D1  VA VT VDD sg13_hv_pmos w=4u l=4u ng=1 m=4
+XMP5 O1  VB VT VDD sg13_hv_pmos w=4u l=4u ng=1 m=4
+XMPD2 VDD VDD VDD VDD sg13_hv_pmos w=4u l=4u ng=1 m=2
+XMN1A D1 D1 N1X1 VSS sg13_hv_nmos w=2u l=6u ng=1 m=1
+XMN1B N1X1 D1 N1X2 VSS sg13_hv_nmos w=2u l=6u ng=1 m=1
+XMN1C N1X2 D1 VSS VSS sg13_hv_nmos w=2u l=6u ng=1 m=1
+XMN2A O1 D1 N2X1 VSS sg13_hv_nmos w=2u l=6u ng=1 m=1
+XMN2B N2X1 D1 N2X2 VSS sg13_hv_nmos w=2u l=6u ng=1 m=1
+XMN2C N2X2 D1 VSS VSS sg13_hv_nmos w=2u l=6u ng=1 m=1
+XMN3A VG G3 N3X1 VSS sg13_hv_nmos w=2u l=6u ng=1 m=1
+XMN3B N3X1 G3 N3X2 VSS sg13_hv_nmos w=2u l=6u ng=1 m=1
+XMN3C N3X2 G3 VSS VSS sg13_hv_nmos w=2u l=6u ng=1 m=1
+XMND SD  SD VSS VSS sg13_hv_nmos w=2u l=6u ng=1 m=1
+XMNS SU  SD VSS VSS sg13_hv_nmos w=2u l=6u ng=1 m=2
+XMNDD VSS VSS VSS VSS sg13_hv_nmos w=2u l=6u ng=1 m=4
+XCC  VSS O1  cap_cmim w=30u l=30u
+* VREF filter capacitor: filters supply steps that couple in through the wiring
+XCV  VREF VSS cap_cmim w=13u l=100u
+* XCC: top plate (TopMetal1, first terminal) to VSS, Metal5 bottom plate to O1, as drawn
+* --- start-up: senses mirrored core current (XMPS), releases VG near nominal
+* MS2 = 8 series 0.35/10 um devices (equivalent to 0.35/80 um; the HV PMOS PCell caps L at 10 um)
+XMS2A SU6  VSS VDD  VDD sg13_hv_pmos w=0.35u l=10u ng=1 m=1
+XMS2B SU5  VSS SU6  VDD sg13_hv_pmos w=0.35u l=10u ng=1 m=1
+XMS2C SU4  VSS SU5  VDD sg13_hv_pmos w=0.35u l=10u ng=1 m=1
+XMS2D SU3  VSS SU4  VDD sg13_hv_pmos w=0.35u l=10u ng=1 m=1
+XMS2E SU2  VSS SU3  VDD sg13_hv_pmos w=0.35u l=10u ng=1 m=1
+XMS2F SU1  VSS SU2  VDD sg13_hv_pmos w=0.35u l=10u ng=1 m=1
+XMS2G SU0  VSS SU1  VDD sg13_hv_pmos w=0.35u l=10u ng=1 m=1
+XMS2H SU   VSS SU0  VDD sg13_hv_pmos w=0.35u l=10u ng=1 m=1
+XMS1 VG  SU VSS VSS sg13_hv_nmos w=0.5u l=1u ng=1 m=1
+* --- enable: EN high = on. EN low pulls VG to VDD (mirror off), holds the start-up (SU), the
+*     error-amp output (O1) and the buffer low. Pull-up: four series 0.35/10 um PMOS.
+*     XMEF (series 0.35/10 um NMOS, gate VDD) and XMEC (20/10 um PMOS capacitor, about 1 pF) filter the pad:
+*     EN lows shorter than about 100 ns are ignored. The pull-up sits on the filtered node ENF.
+*     XMEG takes ENI (EN through two inverters), so every enable function switches at one threshold
+XMEU1 ENU1 VSS VDD  VDD sg13_hv_pmos w=0.35u l=10u ng=1 m=1
+XMEU2 ENU2 VSS ENU1 VDD sg13_hv_pmos w=0.35u l=10u ng=1 m=1
+XMEU3 ENU3 VSS ENU2 VDD sg13_hv_pmos w=0.35u l=10u ng=1 m=1
+XMEU4 ENF  VSS ENU3 VDD sg13_hv_pmos w=0.35u l=10u ng=1 m=1
+XMEIP ENB ENF VDD VDD sg13_hv_pmos w=1u l=1u ng=1 m=1
+XMEIN ENB ENF VSS VSS sg13_hv_nmos w=1u l=1u ng=1 m=1
+XMEF  EN  VDD ENF VSS sg13_hv_nmos w=0.35u l=10u ng=1 m=1
+XMEC  VDD ENF VDD VDD sg13_hv_pmos w=20u l=10u ng=2 m=1
+XMEJP ENI ENB VDD VDD sg13_hv_pmos w=1u l=1u ng=1 m=1
+XMEJN ENI ENB VSS VSS sg13_hv_nmos w=1u l=1u ng=1 m=1
+XMEG  VG  ENI VDD VDD sg13_hv_pmos w=2u l=0.5u ng=1 m=1
+XMES  SU  ENB VSS VSS sg13_hv_nmos w=1u l=0.5u ng=1 m=1
+XMEO  O1  ENB VSS VSS sg13_hv_nmos w=1u l=0.5u ng=1 m=1
+* --- VREF buffer (100 uA, 100 pF): NMOS-input OTA with PMOS mirror load, NMOS source follower,
+*     MOS capacitor on the OTA output. Bias from the core mirror (XMBP, two units)
+XMBP  NB  VG VDD VDD sg13_hv_pmos w=2u l=6u ng=1 m=2
+XMBN  NB  NB VSS VSS sg13_hv_nmos w=2u l=6u ng=1 m=4
+XMBT  BT  NB VSS VSS sg13_hv_nmos w=2u l=6u ng=1 m=1
+XMBA  BD  VREF BT VSS sg13_hv_nmos w=4u l=4u ng=1 m=2
+XMBB  BX  VBUF BT VSS sg13_hv_nmos w=4u l=4u ng=1 m=2
+XMBL1 BD  BD VDD VDD sg13_hv_pmos w=2u l=6u ng=1 m=1
+XMBL2 BX  BD VDD VDD sg13_hv_pmos w=2u l=6u ng=1 m=1
+XMBF  VDD BX VBUF VSS sg13_hv_nmos w=20u l=0.5u ng=4 m=1
+XMBS  VBUF NB VSS VSS sg13_hv_nmos w=10u l=0.5u ng=1 m=1
+XMBC  VSS BX VSS VSS sg13_hv_nmos w=10u l=10u ng=1 m=6
+XMBE1 BX  ENB VSS VSS sg13_hv_nmos w=1u l=0.5u ng=1 m=1
+XMBE2 VBUF ENB VSS VSS sg13_hv_nmos w=1u l=0.5u ng=1 m=1
+LB O1 G3 1T
+CB G3 INJ 1T
+.ends bgr_stb

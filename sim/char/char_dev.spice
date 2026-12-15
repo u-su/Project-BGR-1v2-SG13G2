@@ -1,0 +1,27 @@
+* Device characterisation: pnpMPA VEB(T), resistor TC, hv MOS
+.lib cornerHBT.lib hbt_typ
+.lib cornerRES.lib res_typ
+.lib cornerMOShv.lib mos_tt
+.param ib=2u
+* PNP diode-connected (base, collector to ground), unit and 8x
+I1 0 e1 {ib}
+XQ1 0 0 e1 pnpMPA a=2p p=6u
+I8 0 e8 {ib}
+XQ8 0 0 e8 pnpMPA a=2p p=6u m=8
+* resistors 1 V across, w=1u l=10u
+Vr r 0 1
+XR1 r 0 0 rppd w=1u l=10u b=0
+XR2 r 0 0 rhigh w=1u l=10u b=0
+.control
+set wr_singlescale
+set wr_vecnames
+option numdgt=7
+dc temp -40 125 5
+let dvbe = v(e1)-v(e8)
+let ippd = -i(Vr)
+wrdata sim/char/pnp_vbe.txt v(e1) v(e8) dvbe
+op
+print v(e1) v(e8)
+let rppd25 = 1/(-@n.xr1.nr1[i]) 
+.endc
+.end

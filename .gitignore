@@ -1,0 +1,18 @@
+# Local files
+.run/
+backups/
+sim/xschem/
+sim/tb/gen/
+# Tool run folders (summaries are kept)
+drc/*/*
+!drc/*/summary.txt
+lvs/*/*
+!lvs/*/run.log
+pex/run*/
+pex/*.log
+netlist/bgr_lvs.spice
+netlist/bgr_top_lvs.spice
+sim/tb/bgr_stb_post.spice
+layout/bgr_top_filled.gds
+# Raw simulation output (make regenerates it; the numbers are in sim/results/)
+sim/tb/res_*.txt

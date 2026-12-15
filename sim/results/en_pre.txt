@@ -1,0 +1,22 @@
+GLITCH width=100n VBUF_dip=0.004 mV recovered_within_1mV_after= us VBUF_end=1.20351 V
+GLITCH width=10n VBUF_dip=0 mV recovered_within_1mV_after= us VBUF_end=1.20351 V
+GLITCH width=10u VBUF_dip=1203.55 mV recovered_within_1mV_after=21.1046 us VBUF_end=1.20351 V
+GLITCH width=1u VBUF_dip=1202.99 mV recovered_within_1mV_after=12.0879 us VBUF_end=1.20351 V
+OPEN T=125 EN=2.57144 V VBUF=1.20137 V
+OPEN T=27 EN=2.43165 V VBUF=1.20352 V
+OPEN T=-40 EN=2.34367 V VBUF=1.2017 V
+THRESH mos=ff T=125 EN_threshold=1.18277 V  pull-up current at EN=0: 0.703653 uA
+THRESH mos=ff T=27 EN_threshold=1.13786 V  pull-up current at EN=0: 0.929248 uA
+THRESH mos=ff T=-40 EN_threshold=1.10789 V  pull-up current at EN=0: 1.15894 uA
+THRESH mos=fs T=125 EN_threshold=1.15276 V  pull-up current at EN=0: 0.629288 uA
+THRESH mos=fs T=27 EN_threshold=1.11779 V  pull-up current at EN=0: 0.830102 uA
+THRESH mos=fs T=-40 EN_threshold=1.09256 V  pull-up current at EN=0: 1.03628 uA
+THRESH mos=sf T=125 EN_threshold=1.1777 V  pull-up current at EN=0: 0.678747 uA
+THRESH mos=sf T=27 EN_threshold=1.14761 V  pull-up current at EN=0: 0.896321 uA
+THRESH mos=sf T=-40 EN_threshold=1.12252 V  pull-up current at EN=0: 1.1186 uA
+THRESH mos=ss T=125 EN_threshold=1.15766 V  pull-up current at EN=0: 0.604601 uA
+THRESH mos=ss T=27 EN_threshold=1.13259 V  pull-up current at EN=0: 0.796653 uA
+THRESH mos=ss T=-40 EN_threshold=1.10759 V  pull-up current at EN=0: 0.994112 uA
+THRESH mos=tt T=125 EN_threshold=1.16285 V  pull-up current at EN=0: 0.654404 uA
+THRESH mos=tt T=27 EN_threshold=1.13278 V  pull-up current at EN=0: 0.863984 uA
+THRESH mos=tt T=-40 EN_threshold=1.10758 V  pull-up current at EN=0: 1.07877 uA

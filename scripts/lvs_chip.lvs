@@ -1,0 +1,49 @@
+# Chip-level LVS deck for layout/bgr_top.gds (scripts/lvs_chip.sh): the PDK SG13G2 deck, unchanged,
+# plus these check-side steps (the GDS is not touched):
+#  - on loading, the Activ of the four sg13g2_Corner cells is cleared in memory. The PDK deck marks
+#    PNPs by the holes of closed p+ tap rings (ptap_holes); the IO ring's guard ring is closed only
+#    through the corners, and its hole (the whole core area) would make every p+ in the core a PNP
+#    emitter and merge the PNP array into one device. The corners carry no devices of interest;
+#  - before alignment, on layout and schematic alike: the bgr core is flattened; the sg13g2_io cells
+#    are reduced to their wiring (devices and subcircuits removed, the rest flattened, floating nets
+#    purged but the chip pins kept, so the rails VDD, IOVDD and the pads are compared by pin). The IO cells are PDK library cells and do not pass the PDK deck against their own CDL;
+#    what is compared is every core device and how the core, pads, IO cells and rails are wired;
+#  - the grounds VSS, IOVSS and VSSA are joined in the schematic: without tap resistors the substrate
+#    joins them in the layout. scripts/top_connect.py checks that their metal stays separate.
+class << self
+  alias_method :pdk_source, :source
+  def source(*args)
+    s = pdk_source(*args)
+    if args.size > 0
+      ly = s.layout
+      c = ly.cell("sg13g2_Corner")
+      li = ly.find_layer(1, 0)
+      ([c.cell_index] + c.called_cells).each { |ci| ly.cell(ci).shapes(li).clear } if c && li
+      puts "lvs_chip: Activ cleared in sg13g2_Corner (#{c ? c.called_cells.size + 1 : 0} cells)"
+    end
+    s
+  end
+  alias_method :pdk_align, :align
+  def lvs_chip_prepare(nl)
+    core = nl.circuit_by_name("bgr")
+    nl.flatten_circuit(core) if core
+    io = []
+    nl.each_circuit { |c| io << c if c.name =~ /\Asg13g2_/i }
+    io.each do |c|
+      c.each_subcircuit.to_a.each { |s| c.remove_subcircuit(s) }
+      c.each_device.to_a.each { |d| c.remove_device(d) }
+    end
+    io.each { |c| nl.flatten_circuit(c) }
+    top = nl.circuit_by_name("bgr_top")
+    gnd = %w(VSS IOVSS VSSA).collect { |n| top.net_by_name(n) }.compact
+    gnd[1..-1].each { |n| top.join_nets(gnd[0], n) } if gnd.size > 1
+    nl.each_circuit { |c| c.purge_nets_keep_pins }
+    puts "lvs_chip: #{top.name}: #{top.each_device.to_a.size} devices, pins " + top.each_pin.collect { |p| p.name }.join(" ")
+  end
+  def align
+    lvs_chip_prepare(netlist)
+    lvs_chip_prepare(schematic)
+    pdk_align
+  end
+end
+# %include /foss/pdks/ihp-sg13g2/libs.tech/klayout/tech/lvs/sg13g2.lvs

@@ -1,0 +1,559 @@
+*********************************************************
+*** NGSPICE file created by KPEX 0.15.0
+*** -----------------------------------------------------
+***     Extraction Engine: KPEX/2.5D
+***     Technology: ihp_sg13g2
+***     Date: 2026-12-14 08:13:08
+*********************************************************
+
+.SUBCKT bgr VDD VSS VREF VBUF EN
+X$2 VDD \$54 VDD \$I49 sg13_hv_pmos w=1e-05 l=1e-05 as=3.4e-12 ad=1.9e-12
++ ps=2.068e-05 pd=1.038e-05
+X$3 VDD \$54 VDD \$I49 sg13_hv_pmos w=1e-05 l=1e-05 as=1.9e-12 ad=3.4e-12
++ ps=1.038e-05 pd=2.068e-05
+X$4 \$54 VDD EN VSS sg13_hv_nmos w=3.5e-07 l=1e-05 as=1.19e-13 ad=1.19e-13
++ ps=1.38e-06 pd=1.38e-06
+X$5 \$46 \$54 VDD \$I49 sg13_hv_pmos w=1e-06 l=1e-06 as=3.4e-13 ad=3.4e-13
++ ps=2.68e-06 pd=2.68e-06
+X$6 \$77 \$46 VDD \$I49 sg13_hv_pmos w=1e-06 l=1e-06 as=3.4e-13 ad=3.4e-13
++ ps=2.68e-06 pd=2.68e-06
+X$7 \$69 \$77 VDD \$I49 sg13_hv_pmos w=2e-06 l=5e-07 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$8 \$26 VBUF \$67 VSS sg13_hv_nmos w=4e-06 l=4e-06 as=1.36e-12 ad=1.36e-12
++ ps=8.68e-06 pd=8.68e-06
+X$9 \$26 VBUF \$67 VSS sg13_hv_nmos w=4e-06 l=4e-06 as=1.36e-12 ad=1.36e-12
++ ps=8.68e-06 pd=8.68e-06
+X$10 \$76 VREF \$67 VSS sg13_hv_nmos w=4e-06 l=4e-06 as=1.36e-12 ad=1.36e-12
++ ps=8.68e-06 pd=8.68e-06
+X$11 \$76 VREF \$67 VSS sg13_hv_nmos w=4e-06 l=4e-06 as=1.36e-12 ad=1.36e-12
++ ps=8.68e-06 pd=8.68e-06
+X$12 VBUF \$55 VSS VSS sg13_hv_nmos w=1e-05 l=5e-07 as=3.4e-12 ad=3.4e-12
++ ps=2.068e-05 pd=2.068e-05
+X$13 \$46 \$54 VSS VSS sg13_hv_nmos w=1e-06 l=1e-06 as=3.4e-13 ad=3.4e-13
++ ps=2.68e-06 pd=2.68e-06
+X$14 VSS \$46 \$77 VSS sg13_hv_nmos w=1e-06 l=1e-06 as=3.4e-13 ad=3.4e-13
++ ps=2.68e-06 pd=2.68e-06
+X$15 \$26 \$46 VSS VSS sg13_hv_nmos w=1e-06 l=5e-07 as=3.4e-13 ad=3.4e-13
++ ps=2.68e-06 pd=2.68e-06
+X$16 \$89 \$46 VSS VSS sg13_hv_nmos w=1e-06 l=5e-07 as=3.4e-13 ad=3.4e-13
++ ps=2.68e-06 pd=2.68e-06
+X$17 VBUF \$46 VSS VSS sg13_hv_nmos w=1e-06 l=5e-07 as=3.4e-13 ad=3.4e-13
++ ps=2.68e-06 pd=2.68e-06
+X$18 \$80 \$46 VSS VSS sg13_hv_nmos w=1e-06 l=5e-07 as=3.4e-13 ad=3.4e-13
++ ps=2.68e-06 pd=2.68e-06
+X$19 VDD \$26 VBUF VSS sg13_hv_nmos w=5e-06 l=5e-07 as=1.7e-12 ad=9.5e-13
++ ps=1.068e-05 pd=5.38e-06
+X$20 VBUF \$26 VDD VSS sg13_hv_nmos w=5e-06 l=5e-07 as=9.5e-13 ad=9.5e-13
++ ps=5.38e-06 pd=5.38e-06
+X$21 VDD \$26 VBUF VSS sg13_hv_nmos w=5e-06 l=5e-07 as=9.5e-13 ad=9.5e-13
++ ps=5.38e-06 pd=5.38e-06
+X$22 VBUF \$26 VDD VSS sg13_hv_nmos w=5e-06 l=5e-07 as=9.5e-13 ad=1.7e-12
++ ps=5.38e-06 pd=1.068e-05
+X$23 VSS \$26 VSS VSS sg13_hv_nmos w=1e-05 l=1e-05 as=3.4e-12 ad=1.9e-12
++ ps=2.068e-05 pd=1.038e-05
+X$24 VSS \$26 VSS VSS sg13_hv_nmos w=1e-05 l=1e-05 as=1.9e-12 ad=1.9e-12
++ ps=1.038e-05 pd=1.038e-05
+X$25 VSS \$26 VSS VSS sg13_hv_nmos w=1e-05 l=1e-05 as=1.9e-12 ad=3.4e-12
++ ps=1.038e-05 pd=2.068e-05
+X$26 VSS \$26 VSS VSS sg13_hv_nmos w=1e-05 l=1e-05 as=3.4e-12 ad=1.9e-12
++ ps=2.068e-05 pd=1.038e-05
+X$27 VSS \$26 VSS VSS sg13_hv_nmos w=1e-05 l=1e-05 as=1.9e-12 ad=1.9e-12
++ ps=1.038e-05 pd=1.038e-05
+X$28 VSS \$26 VSS VSS sg13_hv_nmos w=1e-05 l=1e-05 as=1.9e-12 ad=3.4e-12
++ ps=1.038e-05 pd=2.068e-05
+X$29 VSS VSS ptap1
+X$30 VDD \$I49 ntap1
+X$31 VSS VSS \$6 pnpMPA a=2e-12 p=6e-06 m=1
+X$32 VSS VSS \$6 pnpMPA a=2e-12 p=6e-06 m=1
+X$33 VSS VSS \$6 pnpMPA a=2e-12 p=6e-06 m=1
+X$34 VSS VSS \$6 pnpMPA a=2e-12 p=6e-06 m=1
+X$35 VSS VSS \$6 pnpMPA a=2e-12 p=6e-06 m=1
+X$36 VSS VSS \$6 pnpMPA a=2e-12 p=6e-06 m=1
+X$37 VSS VSS \$6 pnpMPA a=2e-12 p=6e-06 m=1
+X$38 VSS VSS \$6 pnpMPA a=2e-12 p=6e-06 m=1
+X$39 VSS VSS \$22 pnpMPA a=2e-12 p=6e-06 m=1
+X$40 VSS VSS \$96 pnpMPA a=2e-12 p=6e-06 m=1
+X$41 VSS VSS VSS pnpMPA a=2e-12 p=6e-06 m=1
+X$42 VSS VSS VSS pnpMPA a=2e-12 p=6e-06 m=1
+X$43 VSS VSS ptap1
+X$44 \$41 \$6 VSS rppd w=1e-06 l=4e-05 ps=0 b=0 m=1
+X$45 \$14 \$24 VSS rppd w=1e-06 l=4e-05 ps=0 b=0 m=1
+X$46 \$14 VREF VSS rppd w=1e-06 l=4e-05 ps=0 b=0 m=1
+X$47 \$58 \$22 VSS rppd w=1e-06 l=4e-05 ps=0 b=0 m=1
+X$48 \$25 \$24 VSS rppd w=1e-06 l=4e-05 ps=0 b=0 m=1
+X$49 \$25 \$37 VSS rppd w=1e-06 l=4e-05 ps=0 b=0 m=1
+X$50 \$39 \$37 VSS rppd w=1e-06 l=4e-05 ps=0 b=0 m=1
+X$51 \$42 \$38 VSS rppd w=1e-06 l=4e-05 ps=0 b=0 m=1
+X$52 \$39 \$38 VSS rppd w=1e-06 l=4e-05 ps=0 b=0 m=1
+X$53 \$45 \$40 VSS rppd w=1e-06 l=4e-05 ps=0 b=0 m=1
+X$54 \$42 \$40 VSS rppd w=1e-06 l=4e-05 ps=0 b=0 m=1
+X$55 \$41 \$97 VSS rppd w=1e-06 l=4e-05 ps=0 b=0 m=1
+X$56 \$48 \$44 VSS rppd w=1e-06 l=4e-05 ps=0 b=0 m=1
+X$57 \$45 \$44 VSS rppd w=1e-06 l=4e-05 ps=0 b=0 m=1
+X$58 \$48 \$50 VSS rppd w=1e-06 l=4e-05 ps=0 b=0 m=1
+X$59 \$53 \$50 VSS rppd w=1e-06 l=4e-05 ps=0 b=0 m=1
+X$60 \$53 \$57 VSS rppd w=1e-06 l=4e-05 ps=0 b=0 m=1
+X$61 \$58 \$57 VSS rppd w=1e-06 l=4e-05 ps=0 b=0 m=1
+X$62 VSS VSS VSS rppd w=1e-06 l=4e-05 ps=0 b=0 m=1
+X$63 VSS VSS VSS rppd w=1e-06 l=4e-05 ps=0 b=0 m=1
+X$65 VSS VSS ptap1
+X$66 \$69 \$89 VSS VSS sg13_hv_nmos w=5e-07 l=1e-06 as=1.7e-13 ad=1.7e-13
++ ps=1.68e-06 pd=1.68e-06
+X$67 VDD \$I45 ntap1
+X$68 \$100 VSS VDD \$I45 sg13_hv_pmos w=3.5e-07 l=1e-05 as=1.19e-13 ad=1.19e-13
++ ps=1.38e-06 pd=1.38e-06
+X$69 \$91 VSS VDD \$I49 sg13_hv_pmos w=3.5e-07 l=1e-05 as=1.19e-13 ad=1.19e-13
++ ps=1.38e-06 pd=1.38e-06
+X$70 \$94 VSS \$54 \$I49 sg13_hv_pmos w=3.5e-07 l=1e-05 as=1.19e-13 ad=1.19e-13
++ ps=1.38e-06 pd=1.38e-06
+X$71 \$109 VSS \$89 \$I45 sg13_hv_pmos w=3.5e-07 l=1e-05 as=1.19e-13
++ ad=1.19e-13 ps=1.38e-06 pd=1.38e-06
+X$72 \$91 VSS \$92 \$I49 sg13_hv_pmos w=3.5e-07 l=1e-05 as=1.19e-13 ad=1.19e-13
++ ps=1.38e-06 pd=1.38e-06
+X$73 \$94 VSS \$92 \$I49 sg13_hv_pmos w=3.5e-07 l=1e-05 as=1.19e-13 ad=1.19e-13
++ ps=1.38e-06 pd=1.38e-06
+X$74 \$100 VSS \$102 \$I45 sg13_hv_pmos w=3.5e-07 l=1e-05 as=1.19e-13
++ ad=1.19e-13 ps=1.38e-06 pd=1.38e-06
+X$75 \$106 VSS \$102 \$I45 sg13_hv_pmos w=3.5e-07 l=1e-05 as=1.19e-13
++ ad=1.19e-13 ps=1.38e-06 pd=1.38e-06
+X$76 \$107 VSS \$105 \$I45 sg13_hv_pmos w=3.5e-07 l=1e-05 as=1.19e-13
++ ad=1.19e-13 ps=1.38e-06 pd=1.38e-06
+X$77 \$106 VSS \$105 \$I45 sg13_hv_pmos w=3.5e-07 l=1e-05 as=1.19e-13
++ ad=1.19e-13 ps=1.38e-06 pd=1.38e-06
+X$78 \$107 VSS \$108 \$I45 sg13_hv_pmos w=3.5e-07 l=1e-05 as=1.19e-13
++ ad=1.19e-13 ps=1.38e-06 pd=1.38e-06
+X$79 \$109 VSS \$108 \$I45 sg13_hv_pmos w=3.5e-07 l=1e-05 as=1.19e-13
++ ad=1.19e-13 ps=1.38e-06 pd=1.38e-06
+X$80 VDD \$98 ntap1
+X$81 VDD VDD VDD \$98 sg13_hv_pmos w=4e-06 l=4e-06 as=1.36e-12 ad=1.36e-12
++ ps=8.68e-06 pd=8.68e-06
+X$82 VDD VDD VDD \$98 sg13_hv_pmos w=4e-06 l=4e-06 as=1.36e-12 ad=1.36e-12
++ ps=8.68e-06 pd=8.68e-06
+X$83 \$72 \$96 \$95 \$98 sg13_hv_pmos w=4e-06 l=4e-06 as=1.36e-12 ad=1.36e-12
++ ps=8.68e-06 pd=8.68e-06
+X$84 \$72 \$96 \$95 \$98 sg13_hv_pmos w=4e-06 l=4e-06 as=1.36e-12 ad=1.36e-12
++ ps=8.68e-06 pd=8.68e-06
+X$85 \$95 \$96 \$72 \$98 sg13_hv_pmos w=4e-06 l=4e-06 as=1.36e-12 ad=1.36e-12
++ ps=8.68e-06 pd=8.68e-06
+X$86 \$95 \$96 \$72 \$98 sg13_hv_pmos w=4e-06 l=4e-06 as=1.36e-12 ad=1.36e-12
++ ps=8.68e-06 pd=8.68e-06
+X$87 \$80 \$97 \$95 \$98 sg13_hv_pmos w=4e-06 l=4e-06 as=1.36e-12 ad=1.36e-12
++ ps=8.68e-06 pd=8.68e-06
+X$88 \$80 \$97 \$95 \$98 sg13_hv_pmos w=4e-06 l=4e-06 as=1.36e-12 ad=1.36e-12
++ ps=8.68e-06 pd=8.68e-06
+X$89 \$95 \$97 \$80 \$98 sg13_hv_pmos w=4e-06 l=4e-06 as=1.36e-12 ad=1.36e-12
++ ps=8.68e-06 pd=8.68e-06
+X$90 \$95 \$97 \$80 \$98 sg13_hv_pmos w=4e-06 l=4e-06 as=1.36e-12 ad=1.36e-12
++ ps=8.68e-06 pd=8.68e-06
+X$91 VSS VSS ptap1
+X$92 \$55 \$55 VSS VSS sg13_hv_nmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$93 \$55 \$55 VSS VSS sg13_hv_nmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$94 \$55 \$55 VSS VSS sg13_hv_nmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$95 \$55 \$55 VSS VSS sg13_hv_nmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$96 \$67 \$55 VSS VSS sg13_hv_nmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$97 \$69 \$80 \$79 VSS sg13_hv_nmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$98 \$80 \$72 \$71 VSS sg13_hv_nmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$99 \$81 \$72 \$71 VSS sg13_hv_nmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$100 \$81 \$72 VSS VSS sg13_hv_nmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$101 \$83 \$72 VSS VSS sg13_hv_nmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$102 \$83 \$72 \$74 VSS sg13_hv_nmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$103 \$72 \$72 \$74 VSS sg13_hv_nmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$104 \$88 \$80 \$79 VSS sg13_hv_nmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$105 \$88 \$80 VSS VSS sg13_hv_nmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$106 \$87 \$87 VSS VSS sg13_hv_nmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$107 \$89 \$87 VSS VSS sg13_hv_nmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$108 \$89 \$87 VSS VSS sg13_hv_nmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$109 VSS VSS VSS VSS sg13_hv_nmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$110 VSS VSS VSS VSS sg13_hv_nmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$111 VSS VSS VSS VSS sg13_hv_nmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$112 VSS VSS VSS VSS sg13_hv_nmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$113 VDD \$I20 ntap1
+X$114 VDD \$76 \$26 \$I49 sg13_hv_pmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$115 VDD \$69 \$55 \$I49 sg13_hv_pmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$116 VDD \$69 VDD \$I20 sg13_hv_pmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$117 VDD \$69 VDD \$I20 sg13_hv_pmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$118 \$87 \$69 VDD \$I20 sg13_hv_pmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$119 \$95 \$69 VDD \$I20 sg13_hv_pmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$120 \$69 \$69 VDD \$I20 sg13_hv_pmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$121 VREF \$69 VDD \$I20 sg13_hv_pmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$122 \$97 \$69 VDD \$I20 sg13_hv_pmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$123 \$96 \$69 VDD \$I20 sg13_hv_pmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$124 \$95 \$69 VDD \$I20 sg13_hv_pmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$125 VDD \$69 VDD \$I20 sg13_hv_pmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$126 VDD \$69 \$95 \$I20 sg13_hv_pmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$127 VDD \$69 \$96 \$I20 sg13_hv_pmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$128 VDD \$69 \$97 \$I20 sg13_hv_pmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$129 VDD \$69 VREF \$I20 sg13_hv_pmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$130 VDD \$69 \$69 \$I20 sg13_hv_pmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$131 VDD \$69 \$95 \$I20 sg13_hv_pmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$132 VDD \$69 \$55 \$I49 sg13_hv_pmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$133 VDD \$76 \$76 \$I49 sg13_hv_pmos w=2e-06 l=6e-06 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+Cext_1 \$100 \$106 0.00512762f
+Cext_2 \$100 \$89 0.00105686f
+Cext_3 \$100 \$I45 0.0848181f
+Cext_4 \$100 VDD 0.0685871f
+Cext_5 \$100 VSS 0.0654042f
+Cext_6 \$102 \$105 0.00512762f
+Cext_7 \$102 \$89 0.00317069f
+Cext_8 \$102 \$I45 0.0866924f
+Cext_9 \$102 VDD 0.0643187f
+Cext_10 \$102 VSS 0.0631893f
+Cext_11 \$105 \$108 0.00512762f
+Cext_12 \$105 \$89 0.00298104f
+Cext_13 \$105 \$I45 0.0868308f
+Cext_14 \$105 VDD 0.0563527f
+Cext_15 \$105 VSS 0.0631893f
+Cext_16 \$106 \$107 0.00512762f
+Cext_17 \$106 \$89 0.000256877f
+Cext_18 \$106 \$I45 0.0847466f
+Cext_19 \$106 VDD 0.0629352f
+Cext_20 \$106 VSS 0.0678349f
+Cext_21 \$107 \$109 0.00512762f
+Cext_22 \$107 \$I45 0.0847466f
+Cext_23 \$107 VDD 0.0629352f
+Cext_24 \$107 VSS 0.0682205f
+Cext_25 \$108 \$89 0.00887866f
+Cext_26 \$108 \$I45 0.0868308f
+Cext_27 \$108 VDD 0.0543145f
+Cext_28 \$108 VSS 0.0631893f
+Cext_29 \$109 \$I45 0.0866827f
+Cext_30 \$109 VDD 0.0659664f
+Cext_31 \$109 VSS 0.0708896f
+Cext_32 \$14 \$25 0.00756467f
+Cext_33 \$14 \$26 0.00306718f
+Cext_34 \$14 VSS 0.652704f
+Cext_35 \$22 \$24 0.000790383f
+Cext_36 \$22 \$37 0.00258089f
+Cext_37 \$22 \$38 0.000279331f
+Cext_38 \$22 \$40 0.00148037f
+Cext_39 \$22 \$44 0.000279331f
+Cext_40 \$22 \$50 0.000279331f
+Cext_41 \$22 \$57 0.0100825f
+Cext_42 \$22 \$6 1.41598f
+Cext_43 \$22 \$69 0.0334372f
+Cext_44 \$22 \$80 0.101842f
+Cext_45 \$22 \$97 0.678446f
+Cext_46 \$22 VREF 4.40892f
+Cext_47 \$22 VSS 2.74995f
+Cext_48 \$24 \$37 0.00756467f
+Cext_49 \$24 VREF 0.0113441f
+Cext_50 \$24 VSS 0.636356f
+Cext_51 \$25 \$26 0.00306718f
+Cext_52 \$25 \$39 0.00756467f
+Cext_53 \$25 VSS 0.643961f
+Cext_54 \$26 \$39 0.00306718f
+Cext_55 \$26 \$41 0.00306718f
+Cext_56 \$26 \$42 0.00306718f
+Cext_57 \$26 \$45 0.00153359f
+Cext_58 \$26 \$46 0.55947f
+Cext_59 \$26 \$54 0.613455f
+Cext_60 \$26 \$55 0.402411f
+Cext_61 \$26 \$67 0.080049f
+Cext_62 \$26 \$69 0.00153276f
+Cext_63 \$26 \$76 0.379727f
+Cext_64 \$26 \$77 0.00810934f
+Cext_65 \$26 \$80 0.077824f
+Cext_66 \$26 \$89 0.00207759f
+Cext_67 \$26 \$I49 0.190167f
+Cext_68 \$26 VBUF 2.6543f
+Cext_69 \$26 VDD 0.789652f
+Cext_70 \$26 VREF 0.0631381f
+Cext_71 \$26 VSS 25.3879f
+Cext_72 \$37 \$38 0.00756467f
+Cext_73 \$37 VREF 0.000240118f
+Cext_74 \$37 VSS 0.636377f
+Cext_75 \$38 \$40 0.00973545f
+Cext_76 \$38 \$6 0.00309079f
+Cext_77 \$38 VREF 0.000240118f
+Cext_78 \$38 VSS 0.636377f
+Cext_79 \$39 \$42 0.00756467f
+Cext_80 \$39 VSS 0.643961f
+Cext_81 \$40 \$44 0.00973545f
+Cext_82 \$40 \$6 0.0749032f
+Cext_83 \$40 \$80 0.0105821f
+Cext_84 \$40 \$97 0.0777933f
+Cext_85 \$40 VREF 0.00105589f
+Cext_86 \$40 VSS 1.08584f
+Cext_87 \$41 \$42 0.00756467f
+Cext_88 \$41 \$45 0.00756467f
+Cext_89 \$41 VSS 0.643961f
+Cext_90 \$42 VSS 0.643875f
+Cext_91 \$44 \$50 0.00756467f
+Cext_92 \$44 \$80 0.00346592f
+Cext_93 \$44 \$97 0.00462683f
+Cext_94 \$44 VREF 0.000240118f
+Cext_95 \$44 VSS 0.636827f
+Cext_96 \$45 \$48 0.00756467f
+Cext_97 \$45 VSS 0.644014f
+Cext_98 \$46 \$54 1.17629f
+Cext_99 \$46 \$55 0.0751095f
+Cext_100 \$46 \$67 0.0215534f
+Cext_101 \$46 \$69 0.00788834f
+Cext_102 \$46 \$76 0.0893109f
+Cext_103 \$46 \$77 1.02088f
+Cext_104 \$46 \$80 0.112582f
+Cext_105 \$46 \$89 0.0600333f
+Cext_106 \$46 \$I49 0.566063f
+Cext_107 \$46 EN 0.113002f
+Cext_108 \$46 VBUF 1.20114f
+Cext_109 \$46 VDD 0.413709f
+Cext_110 \$46 VREF 0.144699f
+Cext_111 \$46 VSS 3.37641f
+Cext_112 \$48 \$53 0.00756467f
+Cext_113 \$48 \$80 0.0050649f
+Cext_114 \$48 \$89 0.00010492f
+Cext_115 \$48 VSS 0.647456f
+Cext_116 \$50 \$57 0.00756467f
+Cext_117 \$50 \$80 0.00346592f
+Cext_118 \$50 \$97 0.00462683f
+Cext_119 \$50 VREF 0.000240118f
+Cext_120 \$50 VSS 0.636827f
+Cext_121 \$53 \$58 0.00756467f
+Cext_122 \$53 \$80 0.00440019f
+Cext_123 \$53 \$89 0.000315354f
+Cext_124 \$53 VSS 0.644237f
+Cext_125 \$54 \$55 0.458252f
+Cext_126 \$54 \$67 0.0711262f
+Cext_127 \$54 \$69 0.233981f
+Cext_128 \$54 \$76 0.845956f
+Cext_129 \$54 \$77 0.161394f
+Cext_130 \$54 \$89 0.00224094f
+Cext_131 \$54 \$91 0.00385838f
+Cext_132 \$54 \$92 0.00709121f
+Cext_133 \$54 \$94 0.00511122f
+Cext_134 \$54 \$I45 0.000401241f
+Cext_135 \$54 \$I49 5.05527f
+Cext_136 \$54 EN 0.00509064f
+Cext_137 \$54 VBUF 0.275462f
+Cext_138 \$54 VDD 2.34828f
+Cext_139 \$54 VREF 0.266058f
+Cext_140 \$54 VSS 2.26384f
+Cext_141 \$55 \$67 0.254809f
+Cext_142 \$55 \$69 0.289744f
+Cext_143 \$55 \$76 0.335853f
+Cext_144 \$55 \$77 0.0010568f
+Cext_145 \$55 \$80 0.000768134f
+Cext_146 \$55 \$89 0.040573f
+Cext_147 \$55 \$I49 0.516721f
+Cext_148 \$55 VBUF 1.07596f
+Cext_149 \$55 VDD 1.9318f
+Cext_150 \$55 VREF 0.280756f
+Cext_151 \$55 VSS 5.93152f
+Cext_152 \$57 \$80 0.00346592f
+Cext_153 \$57 \$97 0.00462683f
+Cext_154 \$57 VREF 0.000240118f
+Cext_155 \$57 VSS 0.636827f
+Cext_156 \$58 \$69 0.000410126f
+Cext_157 \$58 \$80 0.00431157f
+Cext_158 \$58 \$89 0.000296433f
+Cext_159 \$58 VSS 0.655831f
+Cext_160 \$6 \$80 0.0641204f
+Cext_161 \$6 \$96 0.119099f
+Cext_162 \$6 \$97 0.270941f
+Cext_163 \$6 VREF 0.0569128f
+Cext_164 \$6 VSS 11.8109f
+Cext_165 \$67 \$76 0.0586696f
+Cext_166 \$67 \$77 0.00945615f
+Cext_167 \$67 \$89 0.00268826f
+Cext_168 \$67 EN 0.000335788f
+Cext_169 \$67 VBUF 0.474441f
+Cext_170 \$67 VDD 0.0405097f
+Cext_171 \$67 VREF 0.791637f
+Cext_172 \$67 VSS 1.13398f
+Cext_173 \$69 \$71 0.00361845f
+Cext_174 \$69 \$72 0.105801f
+Cext_175 \$69 \$74 0.0034288f
+Cext_176 \$69 \$76 0.541977f
+Cext_177 \$69 \$77 0.0828269f
+Cext_178 \$69 \$79 0.00279948f
+Cext_179 \$69 \$80 0.577377f
+Cext_180 \$69 \$87 4.15365f
+Cext_181 \$69 \$88 0.00887283f
+Cext_182 \$69 \$89 0.451874f
+Cext_183 \$69 \$91 0.000176574f
+Cext_184 \$69 \$95 1.7624f
+Cext_185 \$69 \$96 0.834372f
+Cext_186 \$69 \$97 1.16967f
+Cext_187 \$69 \$98 0.0512526f
+Cext_188 \$69 \$I20 13.781f
+Cext_189 \$69 \$I49 2.00047f
+Cext_190 \$69 VBUF 0.000230641f
+Cext_191 \$69 VDD 5.21209f
+Cext_192 \$69 VREF 3.56588f
+Cext_193 \$69 VSS 9.14339f
+Cext_194 \$71 \$72 0.255819f
+Cext_195 \$71 \$80 0.0112523f
+Cext_196 \$71 \$97 0.000767546f
+Cext_197 \$71 VREF 0.00933618f
+Cext_198 \$71 VSS 0.341243f
+Cext_199 \$72 \$74 0.271611f
+Cext_200 \$72 \$79 0.00862374f
+Cext_201 \$72 \$80 2.14391f
+Cext_202 \$72 \$81 0.263209f
+Cext_203 \$72 \$83 0.272147f
+Cext_204 \$72 \$87 0.188939f
+Cext_205 \$72 \$89 0.187948f
+Cext_206 \$72 \$95 0.135714f
+Cext_207 \$72 \$96 1.1419f
+Cext_208 \$72 \$97 0.442578f
+Cext_209 \$72 \$98 1.70942f
+Cext_210 \$72 \$I20 0.000794965f
+Cext_211 \$72 VDD 0.41813f
+Cext_212 \$72 VREF 0.229903f
+Cext_213 \$72 VSS 6.16821f
+Cext_214 \$74 \$80 0.0025985f
+Cext_215 \$74 VREF 0.00918602f
+Cext_216 \$74 VSS 0.341108f
+Cext_217 \$76 \$77 0.0499537f
+Cext_218 \$76 \$89 0.00385187f
+Cext_219 \$76 \$91 0.000221888f
+Cext_220 \$76 \$I49 1.64588f
+Cext_221 \$76 EN 0.00137653f
+Cext_222 \$76 VBUF 0.233441f
+Cext_223 \$76 VDD 0.449529f
+Cext_224 \$76 VREF 0.691932f
+Cext_225 \$76 VSS 1.65486f
+Cext_226 \$77 \$I49 1.00368f
+Cext_227 \$77 EN 0.86962f
+Cext_228 \$77 VBUF 0.0237035f
+Cext_229 \$77 VDD 0.464197f
+Cext_230 \$77 VREF 0.152673f
+Cext_231 \$77 VSS 0.727731f
+Cext_232 \$79 \$80 0.343146f
+Cext_233 \$79 \$81 0.0231008f
+Cext_234 \$79 \$87 0.00263076f
+Cext_235 \$79 \$97 0.000272155f
+Cext_236 \$79 VSS 0.225226f
+Cext_237 \$80 \$81 0.0274932f
+Cext_238 \$80 \$83 0.0101417f
+Cext_239 \$80 \$87 0.890725f
+Cext_240 \$80 \$88 0.272571f
+Cext_241 \$80 \$89 0.879659f
+Cext_242 \$80 \$95 0.215208f
+Cext_243 \$80 \$96 2.18059f
+Cext_244 \$80 \$97 1.47689f
+Cext_245 \$80 \$98 1.60364f
+Cext_246 \$80 \$I45 0.000794965f
+Cext_247 \$80 VDD 0.164713f
+Cext_248 \$80 VREF 3.61694f
+Cext_249 \$80 VSS 1.37529p
+Cext_250 \$81 \$83 0.00640952f
+Cext_251 \$81 \$87 0.000686755f
+Cext_252 \$81 VSS 0.236481f
+Cext_253 \$83 \$87 0.00167024f
+Cext_254 \$83 VSS 0.266317f
+Cext_255 \$87 \$88 0.0229971f
+Cext_256 \$87 \$89 0.276958f
+Cext_257 \$87 \$95 0.309576f
+Cext_258 \$87 \$96 0.108886f
+Cext_259 \$87 \$97 1.71203f
+Cext_260 \$87 \$98 0.00178714f
+Cext_261 \$87 \$I20 1.375f
+Cext_262 \$87 VDD 0.104675f
+Cext_263 \$87 VREF 0.101912f
+Cext_264 \$87 VSS 3.78419f
+Cext_265 \$88 \$89 0.000171598f
+Cext_266 \$88 VSS 0.265684f
+Cext_267 \$89 \$92 0.00149386f
+Cext_268 \$89 \$95 0.00173847f
+Cext_269 \$89 \$96 0.00836316f
+Cext_270 \$89 \$97 0.031551f
+Cext_271 \$89 \$98 0.185393f
+Cext_272 \$89 \$I45 0.686446f
+Cext_273 \$89 \$I49 0.408283f
+Cext_274 \$89 VDD 0.513716f
+Cext_275 \$89 VREF 0.503108f
+Cext_276 \$89 VSS 6.76009f
+Cext_277 \$91 \$94 0.00512762f
+Cext_278 \$91 \$I49 0.132452f
+Cext_279 \$91 VDD 0.00194485f
+Cext_280 \$91 VSS 0.0608595f
+Cext_281 \$92 \$I49 0.112898f
+Cext_282 \$92 VDD 0.0242276f
+Cext_283 \$92 VSS 0.0639624f
+Cext_284 \$94 \$I49 0.132177f
+Cext_285 \$94 VSS 0.0631893f
+Cext_286 \$95 \$96 2.99983f
+Cext_287 \$95 \$97 1.90656f
+Cext_288 \$95 \$98 1.43592f
+Cext_289 \$95 \$I20 2.37018f
+Cext_290 \$95 VDD 1.43552f
+Cext_291 \$95 VREF 0.52796f
+Cext_292 \$95 VSS 0.64376f
+Cext_293 \$96 \$97 5.17448f
+Cext_294 \$96 \$98 2.26516f
+Cext_295 \$96 \$I20 1.27822f
+Cext_296 \$96 VDD 0.49454f
+Cext_297 \$96 VREF 0.252942f
+Cext_298 \$96 VSS 5.10103f
+Cext_299 \$97 \$98 2.35398f
+Cext_300 \$97 \$I20 1.0279f
+Cext_301 \$97 \$I45 0.00211517f
+Cext_302 \$97 VDD 0.348038f
+Cext_303 \$97 VREF 1.69156f
+Cext_304 \$97 VSS 3.33516f
+Cext_305 \$98 VDD 4.18498f
+Cext_306 \$98 VREF 0.0060729f
+Cext_307 \$98 VSS 0.0122568f
+Cext_308 \$I20 VDD 6.84836f
+Cext_309 \$I20 VREF 1.63516f
+Cext_310 \$I20 VSS 0.331059f
+Cext_311 \$I45 VDD 2.04936f
+Cext_312 \$I45 VSS 9.14861f
+Cext_313 \$I49 EN 0.150556f
+Cext_314 \$I49 VBUF 0.00135296f
+Cext_315 \$I49 VDD 11.2592f
+Cext_316 \$I49 VREF 0.00228998f
+Cext_317 \$I49 VSS 5.35429f
+Cext_318 EN VBUF 0.0192417f
+Cext_319 EN VDD 0.136487f
+Cext_320 EN VREF 0.0363016f
+Cext_321 EN VSS 1.60864f
+Cext_322 VBUF VDD 1.40072f
+Cext_323 VBUF VREF 0.393883f
+Cext_324 VBUF VSS 3.88265f
+Cext_325 VDD VREF 0.337598f
+Cext_326 VDD VSS 25.7f
+Cext_327 VREF VSS 1.98231p
+.ENDS bgr

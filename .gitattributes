@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.gds binary
+*.gds.gz binary
+*.png binary
+*.lvsdb binary

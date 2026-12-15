@@ -1,0 +1,5 @@
+sim/results/mc_process_tt_post.txt: 150 samples
+VREF27 mean 1.2028 V  sigma 1.81 mV  3sigma 0.45 %  min 1.1980  max 1.2068
+TC mean 12.6  sigma 1.9  median 12.1  95th pct 16.5  max 20.0 ppm/C
+IDD mean 56.27  sigma 5.46 uA
+VBUF-VREF mean 0.43  sigma 0.04 mV

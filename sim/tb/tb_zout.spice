@@ -1,0 +1,13 @@
+* Output impedance of VREF: 1 A AC current into VREF, typical, 27 C
+.include sim/tb/models_tt.inc
+.include netlist/bgr.spice
+VDD vdd 0 3.3
+X1 vdd 0 vref vbuf vdd bgr
+IZ 0 vref dc 0 ac 1
+.control
+ac dec 10 1 10Meg
+meas ac zout_dc find vm(vref) at=10
+meas ac zout_1k find vm(vref) at=1k
+meas ac zout_100k find vm(vref) at=100k
+.endc
+.end

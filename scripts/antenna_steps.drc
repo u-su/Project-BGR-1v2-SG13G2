@@ -1,0 +1,27 @@
+# Stricter companion to the PDK antenna deck (scripts/antenna.sh).
+# The PDK deck evaluates each finished net: a gate counts as protected if any source/drain
+# diffusion is on its net through any layer. Here the check is done per process step: when
+# metal layer k is etched, only Metal1..k exist, so a diffusion reached only through a higher
+# layer does not protect the gate yet. Ratio of the metal-k area on the partial net to the gate
+# area, against the PDK values Ant.b 200 (no diffusion on the partial net) and Ant.e 20000.
+# Usage: klayout -b -rd in=<gds> -rd top=<cell> -rd out=<lyrdb> -r scripts/antenna_steps.drc
+source($in, $top)
+report("antenna per process step", $out)
+deep
+activ = input(1, 0); gatpoly = input(5, 0); cont = input(6, 0)
+gate = gatpoly & activ
+sd = activ - gatpoly
+poly = gatpoly
+metals = [[8, "Metal1"], [10, "Metal2"], [30, "Metal3"], [50, "Metal4"], [67, "Metal5"], [126, "TopMetal1"], [134, "TopMetal2"]]
+vias = [19, 29, 49, 66, 125, 133]
+m = metals.collect { |l, n| [input(l, 0), n] }
+v = vias.collect { |l| input(l, 0) }
+m.each_index do |k|
+  clear_connections
+  connect(gate, poly); connect(poly, cont); connect(sd, cont); connect(cont, m[0][0])
+  (0...k).each { |i| connect(m[i][0], v[i]); connect(v[i], m[i + 1][0]) }
+  name = m[k][1]
+  # a plain diode layer in antenna_check exempts every partial net that reaches source/drain diffusion
+  bad_nd = antenna_check(gate, m[k][0], 200.0, sd)
+  bad_nd.output("step_#{name}_200", "#{name} etch: metal/gate area >= 200 with no diffusion yet on the net")
+end

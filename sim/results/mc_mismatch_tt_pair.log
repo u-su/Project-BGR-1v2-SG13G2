@@ -1,0 +1,5 @@
+sim/results/mc_mismatch_tt_pair.txt: 100 samples
+VREF27 mean 1.2036 V  sigma 6.93 mV  3sigma 1.73 %  min 1.1882  max 1.2210
+TC mean 12.5  sigma 1.7  median 11.9  95th pct 16.1  max 17.2 ppm/C
+IDD mean 55.99  sigma 1.01 uA
+VBUF-VREF mean 0.42  sigma 0.02 mV

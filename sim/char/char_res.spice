@@ -1,0 +1,15 @@
+* Resistor value versus temperature, w=1u l=10u
+.lib cornerRES.lib res_typ
+V1 a 0 1
+XR1 a 0 0 rppd w=1u l=10u b=0
+V2 b 0 1
+XR2 b 0 0 rhigh w=1u l=10u b=0
+.control
+set wr_singlescale
+set wr_vecnames
+dc temp -40 125 5
+let r_ppd = -1/i(V1)
+let r_high = -1/i(V2)
+wrdata sim/char/res_t.txt r_ppd r_high
+.endc
+.end

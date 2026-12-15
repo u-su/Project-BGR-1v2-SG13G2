@@ -1,0 +1,29 @@
+* Typical-corner performance: temp sweep, line, PSRR, IDD
+.include sim/tb/models_tt.inc
+.include netlist/bgr.spice
+VDD vdd 0 dc 3.3 ac 1
+X1 vdd 0 vref vbuf vdd bgr
+.control
+set wr_singlescale
+set wr_vecnames
+dc temp -40 125 1
+wrdata sim/tb/res_temp_tt.txt v(vref)
+let tc = (maximum(v(vref))-minimum(v(vref)))/mean(v(vref))/165*1e6
+echo "FINAL tc=$&tc"
+dc VDD 0 4 0.01
+wrdata sim/tb/res_line_tt.txt v(vref) i(VDD)
+meas dc v27 find v(vref) at=2.7
+meas dc v36 find v(vref) at=3.6
+meas dc v33 find v(vref) at=3.3
+meas dc idd33 find i(VDD) at=3.3
+let linereg = (v36-v27)/0.9/v33*100
+echo "line %/V = $&linereg"
+ac dec 20 1 100Meg
+let psrr = db(1/v(vref))
+wrdata sim/tb/res_psrr_tt.txt psrr
+meas ac psrr_dc find psrr at=10
+meas ac psrr_1k find psrr at=1k
+meas ac psrr_100k find psrr at=100k
+meas ac psrr_min min psrr
+.endc
+.end

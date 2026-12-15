@@ -1,0 +1,7 @@
+# Project xschemrc: PDK settings plus this folder on the library path.
+source $env(PDK_ROOT)/$env(PDK)/libs.tech/xschem/xschemrc
+append XSCHEM_LIBRARY_PATH :[file dirname [file normalize [info script]]]
+set netlist_dir [file dirname [file normalize [info script]]]/../sim/xschem
+# Figures and screen text in Arial (fontconfig substitutes a metric-compatible font where Arial is missing).
+set svg_font_name Arial
+set cairo_font_name Arial
